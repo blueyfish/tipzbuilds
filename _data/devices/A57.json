@@ -588,6 +588,17 @@
           ]
         }
       ]
+    },
+    {
+      "name": "crDroid",
+      "builds": [
+        {
+          "version": "11.0",
+          "date": "2026-11-07",
+          "tag": "crDroidAndroid-11.0-20261107-A57-v7.39",
+          "github_release_preset": "zbr",
+        }
+      ]
     }
   ]
 }
