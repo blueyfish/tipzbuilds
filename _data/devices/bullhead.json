@@ -12,6 +12,17 @@
           "github_release_preset": "z"
         }
       ]
+    },
+    {
+      "name": "crDroid",
+      "builds": [
+        {
+          "version": "11.0",
+          "date": "2026-11-08",
+          "tag": "crDroidAndroid-11.0-20261108-bullhead-v7.39",
+          "github_release_preset": "zbr"
+        }
+      ]
     }
   ]
 }
