@@ -450,6 +450,16 @@
         },
         {
           "version": "18.1",
+          "date": "2026-11-08",
+          "tag": "lineage-18.1-20261108-UNOFFICIAL-A57",
+          "github_release_preset": "zbr",
+          "changelog_text": [
+            "- Updated with latest camera patches",
+            "- Updated to improve WiFi speeds on device variants"
+          ]
+        },
+        {
+          "version": "18.1",
           "date": "2025-05-23",
           "tag": "lineage-18.1-20250523-UNOFFICIAL-A57",
           "github_release_preset": "zbr",
