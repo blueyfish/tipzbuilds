@@ -7,6 +7,19 @@
       "builds": [
         {
           "version": "18.1",
+          "date": "2026-12-16",
+          "tag": "lineage-18.1-20261216-UNOFFICIAL-axon7",
+          "github_release_preset": "zbr",
+          "changelog_text": [
+            "- Wrap keymaster1 hardware around software implementation",
+            "- Update proprietary blobs from `daisy` (Android 10)",
+            "- Improve GPS usage",
+            "- Drop unsupported SoundTrigger",
+            "- Fix audio amplifier device map"
+          ]
+        },
+        {
+          "version": "18.1",
           "date": "2026-11-01",
           "download": "https://sourceforge.net/projects/tipzbuilds/files/ROMs/ZTE Axon 7/LineageOS 18.1/20261101/lineage-18.1-20261101-UNOFFICIAL-axon7.zip",
           "changelog_text": [
