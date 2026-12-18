@@ -6,6 +6,21 @@
       "name": "LineageOS",
       "builds": [
         {
+          "version": "19.1",
+          "date": "2026-12-18",
+          "tag": "lineage-19.1-20261218-UNOFFICIAL-axon7",
+          "github_release_preset": "zbr",
+          "changelog_text": [
+            "- Updated to LineageOS 19.1 / Android 12L",
+            "- Updated to kernel 4.4.302",
+            "- Enabled full VNDK",
+            "- Switched to FBE encryption",
+            "- Switched to Camera HAL3",
+            "- Dropped support for F2FS userdata/cache",
+            "As this update switched to FBE encryption, **you MUST format data/cache before installing**. Please use the provided **LineageOS Recovery** to perform this operation."
+          ]
+        },
+        {
           "version": "18.1",
           "date": "2026-12-16",
           "tag": "lineage-18.1-20261216-UNOFFICIAL-axon7",
