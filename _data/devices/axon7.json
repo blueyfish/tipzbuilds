@@ -7,6 +7,16 @@
       "builds": [
         {
           "version": "22.2",
+          "date": "2026-12-23",
+          "tag": "lineage-22.2-20261223-UNOFFICIAL-axon7",
+          "github_release_preset": "zbr",
+          "changelog_text": [
+            "- Updated RIL stack from `FP3` (Android 13)",
+            "- Added support for swapping touchkeys",
+          ]
+        },
+        {
+          "version": "22.2",
           "date": "2026-12-22",
           "tag": "lineage-22.2-20261222-UNOFFICIAL-axon7",
           "github_release_preset": "zbr",
